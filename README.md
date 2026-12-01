@@ -21,6 +21,10 @@ npm start -- https://<staging-url>       # staging
 
 A Chrome window opens with a dark panel at the bottom-left. Close the window to quit.
 
+The panel can be moved out of the way: drag it by its title bar, or click **–** to shrink it to a
+small round **NET** icon (red while stalled, green when connected). Click the icon to open the
+panel again, or drag the icon somewhere else.
+
 | Button  | What it does                                                                         |
 | ------- | ------------------------------------------------------------------------------------ |
 | Stall   | The connection goes silent but still looks open: what a weak mobile network does.    |
